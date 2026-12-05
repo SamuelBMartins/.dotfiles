@@ -1,0 +1,10 @@
+[Desktop Entry]
+Hidden=true
+Name=ikhal
+Categories=Office;Calendar;ConsoleOnly;
+GenericName=Calendar application
+Comment=Terminal CLI calendar application
+Icon=x-office-calendar
+Exec=ikhal
+Terminal=true
+Type=Application

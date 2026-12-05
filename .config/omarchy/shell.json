@@ -1,5 +1,6 @@
 {
   "bar": {
+    "background": "opaque",
     "layout": {
       "center": [
         {
@@ -60,13 +61,13 @@
           "id": "omarchy.keyboard-layout"
         },
         {
-          "id": "akshad135.anisync"
-        },
-        {
           "id": "jkoestinger.vpn"
         },
         {
           "id": "omarchy.network"
+        },
+        {
+          "id": "omarchy.mv7plus"
         },
         {
           "id": "omarchy.audio"
@@ -80,18 +81,18 @@
       ],
       "tray": []
     },
-    "position": "top",
-    "transparent": false
+    "position": "top"
   },
   "dock": {
     "pinned": [
-      "org.gnome.Nautilus",
+      "folio",
       "foot",
       "omacalc",
       "omawrite",
       "X",
       "YouTube"
-    ]
+    ],
+    "visibility": "hidden"
   },
   "idle": {
     "lock": 300,

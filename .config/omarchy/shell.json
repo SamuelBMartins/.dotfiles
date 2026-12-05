@@ -49,13 +49,14 @@
       ],
       "right": [
         {
-          "hidden": [],
           "id": "omarchy.tray",
           "pinned": [
             "spotifast",
             "zapfast",
-            "chrome_status_icon_1"
-          ]
+            "chrome_status_icon_1",
+            "main-tray"
+          ],
+          "hidden": []
         },
         {
           "id": "omarchy.keyboard-layout"

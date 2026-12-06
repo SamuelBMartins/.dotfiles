@@ -49,14 +49,14 @@
       ],
       "right": [
         {
+          "hidden": [],
           "id": "omarchy.tray",
           "pinned": [
             "spotifast",
             "zapfast",
             "chrome_status_icon_1",
             "main-tray"
-          ],
-          "hidden": []
+          ]
         },
         {
           "id": "omarchy.keyboard-layout"
@@ -75,6 +75,9 @@
         },
         {
           "id": "omarchy.monitor"
+        },
+        {
+          "id": "jankeesvw.notification-center"
         },
         {
           "id": "omarchy.power"

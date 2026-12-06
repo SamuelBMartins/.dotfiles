@@ -44,5 +44,6 @@ o.window({ tag = "floating-window" }, { size = { 1100, 750 } })
 -- session awake while a Steam/Proton game window has focus.
 o.window({ class = "^steam_app_.*$" }, { idle_inhibit = "focus" })
 
+-- Keep Steam floating, overriding Omarchy's main-window tiling rule.
 -- Steam draws its own window controls, including when floating.
-o.window({ class = "^steam$" }, { ["hyprbars:no_bar"] = true })
+o.window({ class = "^steam$" }, { float = true, ["hyprbars:no_bar"] = true })

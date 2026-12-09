@@ -11,9 +11,6 @@ dofile((os.getenv("OMARCHY_PATH") or "/usr/share/omarchy") .. "/default/hypr/boo
 -- omarchy_preinstalled_bindings = false
 
 -- Load Omarchy defaults.
--- Your own gestures replace Omarchy's defaults.
-omarchy_default_gestures = false
-
 require("default.hypr.omarchy")
 
 -- Put your personal overrides in these files. They're loaded after Omarchy's
@@ -37,3 +34,7 @@ o.window({ tag = "floating-window" }, { size = { 1100, 750 } })
 -- Controller input does not always reset the compositor idle timer. Keep the
 -- session awake while a Steam/Proton game window has focus.
 o.window({ class = "^steam_app_.*$" }, { idle_inhibit = "focus" })
+
+-- Keep Steam floating, overriding Omarchy's main-window tiling rule.
+-- Steam draws its own window controls, including when floating.
+o.window({ class = "^steam$" }, { float = true, ["hyprbars:no_bar"] = true })

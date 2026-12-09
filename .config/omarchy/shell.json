@@ -1,5 +1,6 @@
 {
   "bar": {
+    "background": "opaque",
     "layout": {
       "center": [
         {
@@ -53,14 +54,12 @@
           "pinned": [
             "spotifast",
             "zapfast",
-            "chrome_status_icon_1"
+            "chrome_status_icon_1",
+            "main-tray"
           ]
         },
         {
           "id": "omarchy.keyboard-layout"
-        },
-        {
-          "id": "akshad135.anisync"
         },
         {
           "id": "jkoestinger.vpn"
@@ -81,13 +80,15 @@
           "id": "omarchy.monitor"
         },
         {
+          "id": "jankeesvw.notification-center"
+        },
+        {
           "id": "omarchy.power"
         }
       ],
       "tray": []
     },
-    "position": "top",
-    "transparent": false
+    "position": "top"
   },
   "dock": {
     "pinned": [
@@ -95,6 +96,7 @@
       "foot",
       "omacalc",
       "omawrite",
+      "brave-origin",
       "X",
       "YouTube"
     ],

@@ -2,6 +2,6 @@
 glab = "latest"
 go = "latest"
 java = "latest"
-node = "26.13.1"
+node = "latest"
 
 [settings.upgrade]
